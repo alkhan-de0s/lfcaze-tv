@@ -5,16 +5,8 @@
   "poster": "",
   "channels": [
     {
-      "id": "35",
-      "name": "Yayın 1 (Sky Sports Football UK)"
-    },
-    {
-      "id": "38",
-      "name": "Yayın 2 (Sky Sports Main Event)"
-    },
-    {
-      "id": "120",
-      "name": "Yayın 3 (RMC Sport 2 France)"
+      "id": "<ID'ler>",
+      "name": "Yayın 1 (Kanal <ID'ler>)"
     }
   ]
 }
