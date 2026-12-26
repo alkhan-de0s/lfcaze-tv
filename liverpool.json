@@ -1,0 +1,12 @@
+{
+  "active": true,
+  "match": "Liverpool vs Real Madrid",
+  "info": "",
+  "poster": "",
+  "channels": [
+    {
+      "id": "<ID'ler>",
+      "name": "Yayın 1 (Kanal <ID'ler>)"
+    }
+  ]
+}
